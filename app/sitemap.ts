@@ -17,6 +17,13 @@ const staticRoutes: Entry[] = [
   { path: "/portfolio", changeFrequency: "weekly", priority: 0.95 },
   { path: "/services", changeFrequency: "weekly", priority: 0.9 },
   { path: "/udaleniye-tatu", changeFrequency: "monthly", priority: 0.88 },
+  { path: "/perekrytiye-tatu", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/ispravleniye-tatu", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/mini-tatu", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/parnyye-tatu", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/eskiz-tatu", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/tatuirovka-na-shram", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/konsultatsiya-tatu", changeFrequency: "monthly", priority: 0.85 },
   { path: "/styles", changeFrequency: "monthly", priority: 0.85 },
   { path: "/prices", changeFrequency: "weekly", priority: 0.88 },
   { path: "/about", changeFrequency: "monthly", priority: 0.85 },
@@ -31,8 +38,8 @@ const staticRoutes: Entry[] = [
   { path: "/terms", changeFrequency: "yearly", priority: 0.35 },
 ];
 
-/** Дата последнего SEO-обновления контента (green-zone правки 2026-07-02). */
-const CONTENT_LAST_UPDATED = new Date("2026-07-02T00:00:00Z");
+/** Дата последнего SEO-обновления контента (посадочные + блог 2026-08-06). */
+const CONTENT_LAST_UPDATED = new Date("2026-08-06T00:00:00Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = getPublicSiteUrl().replace(/\/$/, "");
