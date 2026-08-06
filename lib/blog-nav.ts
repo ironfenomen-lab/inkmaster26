@@ -1,5 +1,9 @@
 /** Навигация блога: порядок ≈ приоритет публикации для пользователя */
 export const blogArticleNav = [
+  { href: "/blog/cover-up-ideas", label: "Идеи перекрытия" },
+  { href: "/blog/first-tattoo-checklist", label: "Первая тату: чек-лист" },
+  { href: "/blog/tattoo-and-sun", label: "Тату и солнце" },
+  { href: "/blog/how-long-session", label: "Длительность сеанса" },
   { href: "/blog/pain", label: "Больно ли тату" },
   { href: "/blog/healing", label: "Сколько заживает" },
   { href: "/blog/care", label: "Уход после сеанса" },
