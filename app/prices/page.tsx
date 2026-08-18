@@ -3,9 +3,9 @@ import Link from "next/link";
 import { LeadTieredCta } from "@/components/lead-tiered-cta";
 
 export const metadata: Metadata = {
-  title: "Цены на тату в Ink Masters — от чего зависит стоимость",
+  title: "Сколько стоит тату в Ставрополе — цены Ink Masters: от 3000 ₽",
   description:
-    "Честные ориентиры по размеру и типу работы в Ink Masters, Ставрополь. Точная сумма после осмотра зоны и эскиза; консультация бесплатно. Запись — телефон, Telegram, VK или контакты.",
+    "Цены на тату в Ставрополе: мини от 3000 ₽, средние от 5000 ₽, крупные от 8000 ₽, перекрытие от 5000 ₽, коррекция от 2000 ₽. Консультация бесплатно. Точная сумма — после осмотра зоны и эскиза.",
 };
 
 export default function PricesPage() {
